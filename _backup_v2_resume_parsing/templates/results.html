@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ATS Results</title>
+</head>
+<body>
+
+<h1>ATS Resume Analysis</h1>
+
+<h2>Job Description</h2>
+<p>{{ job_description }}</p>
+
+<hr>
+
+<h2>Extracted Resume Text Preview</h2>
+
+{% for filename, text in resumes.items() %}
+    <h3>{{ filename }}</h3>
+    <p>{{ text }}</p>
+    <hr>
+{% endfor %}
+
+</body>
+</html>

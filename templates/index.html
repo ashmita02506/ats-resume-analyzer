@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ATS Resume Shortlister</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>ATS Resume Shortlister</h1>
+
+    <form method="post" action="/analyze" enctype="multipart/form-data">
+
+        <label><strong>Job Description</strong></label><br>
+        <textarea name="job_description" rows="8" cols="60"
+                  placeholder="Paste the Job Description here..." required></textarea>
+
+        <br><br>
+
+        <label><strong>Upload Resumes (PDF or TXT)</strong></label><br>
+        <input type="file" name="resumes" multiple required>
+
+        <br><br>
+        <button type="submit">Analyze Resumes</button>
+    </form>
+</body>
+
+</html>
